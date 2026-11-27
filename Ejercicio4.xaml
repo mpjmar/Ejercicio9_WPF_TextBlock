@@ -1,0 +1,31 @@
+﻿<Window x:Class="Ejercicio9_WPF_TextBlock.Ejercicio4"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+        xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+        xmlns:local="clr-namespace:Ejercicio9_WPF_TextBlock"
+        mc:Ignorable="d"
+        Title="Ejercicio 4" Height="250" Width="350">
+    <Grid>
+        <TextBlock Margin="10"
+                   Foreground="Red"
+                   TextWrapping="Wrap">
+
+            <Run Text="Primera línea de texto en rojo."/>
+            <LineBreak/>
+
+            <Run Text="Segunda línea de texto en azul."
+                 Foreground="Blue"/>
+            <LineBreak/>
+
+            <Run Text="Tercera línea de texto en verde."
+                 Foreground="Green"/>
+            <LineBreak/>
+
+            <Run Text="Esta palabra está en "/>
+            <Run Text="negrita"
+                 FontWeight="Bold"/>
+
+        </TextBlock>
+    </Grid>
+</Window>
